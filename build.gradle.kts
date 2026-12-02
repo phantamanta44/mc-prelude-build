@@ -11,10 +11,17 @@ version = "1.0.1"
 repositories {
     mavenLocal()
     maven {
+        name = "Prelude"
+        url = uri("https://maven.evening.st/")
+        mavenContent {
+            includeGroupByRegex("""st\.evening\..+""")
+        }
+    }
+    maven {
         name = "GTNH Maven"
         url = uri("https://nexus.gtnewhorizons.com/repository/public/")
         mavenContent {
-            includeGroupByRegex("com\\.gtnewhorizons\\..+")
+            includeGroupByRegex("""com\.gtnewhorizons\..+""")
             includeGroup("com.gtnewhorizons")
         }
     }

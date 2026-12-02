@@ -258,9 +258,16 @@ class PreludeBuildPlugin : Plugin<Project> {
 
         project.repositories {
             mavenLocal()
-            maven {
-                it.name = "CleanroomMC"
-                it.url = URI.create("https://maven.cleanroommc.com")
+            maven { repo ->
+                repo.name = "Prelude"
+                repo.url = URI.create("https://maven.evening.st/")
+                repo.mavenContent {
+                    it.includeGroupByRegex("""st\.evening\..+""")
+                }
+            }
+            maven { repo ->
+                repo.name = "CleanroomMC"
+                repo.url = URI.create("https://maven.cleanroommc.com/")
             }
         }
 
