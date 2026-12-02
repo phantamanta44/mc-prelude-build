@@ -7,7 +7,7 @@ kt-invoke-control-plugin = "2.4.20-0.1.0"
 jspecify = "1.0.0"
 forgelin = "2.4.20.0"
 
-mixin-booter = "12.2"
+mixin-booter = "12.6"
 
 kt-invoke-control-lib = "0.1.0"
 prelude = "0.0.1"
