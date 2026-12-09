@@ -6,7 +6,7 @@ plugins {
 }
 
 group = "st.evening.mc.prelude"
-version = "1.0.2"
+version = "1.0.3"
 
 repositories {
     mavenLocal()

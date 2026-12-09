@@ -10,7 +10,7 @@ forgelin = "2.4.20.0"
 mixin-booter = "12.6"
 
 kt-invoke-control-lib = "0.1.0"
-prelude = "0.0.1"
+prelude = "0.0.2"
 
 [plugins]
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
